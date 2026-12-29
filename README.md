@@ -1,4 +1,4 @@
-# Valvet Patels
+
 
 A responsive boutique storefront for handmade beaded bags, beaded gajras and accessories.
 
